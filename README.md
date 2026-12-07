@@ -47,6 +47,7 @@ Fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos.
 | [src/](src/README.md) | Desenvolvimento previsto |
 | [hardware/](hardware/README.md) | Sensoriamento |
 | [governance/](governance/README.md) | Ética, direitos e governança |
+| [docs/](docs/README.md) | Fonte do portal científico |
 
 ## Maturidade e citação
 
@@ -57,3 +58,5 @@ PINHEIRO, Juan Pablo Muniz. *ETNOCLIMA: fundamentos epistemológicos, socioambie
 Metadados: [CITATION.cff](CITATION.cff). Para reutilização do White Paper, consulte a licença do depósito Zenodo. Não se presume licença para código ou dados futuros.
 
 A hospedagem técnica pela AnnITech não constitui declaração de afiliação formal. Redação e revisão assistidas por IA; aprovação e responsabilidade autoral cabem ao autor.
+
+[Contribuições](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Histórico](CHANGELOG.md)
