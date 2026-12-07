@@ -23,7 +23,9 @@ Fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos.
 | DOI de todas as versões | [10.5281/zenodo.24957493](https://doi.org/10.5281/zenodo.24957493) |
 | Estado científico | Proposta de pesquisa não revisada por pares |
 
-**[Ler White Paper e sumário](publications/white-paper/volume-i/v0.5.2/README.md) · [Acessar publicação no Zenodo](https://doi.org/10.5281/zenodo.24957494)**
+**[PDF original](publications/white-paper/volume-i/v0.5.2/ETNOCLIMA_White_Paper_Vol_I_v0.5.2.pdf) · [Ler White Paper e sumário](publications/white-paper/volume-i/v0.5.2/README.md) · [Acessar publicação no Zenodo](https://doi.org/10.5281/zenodo.24957494)**
+
+[Portal científico](https://annitech-br.github.io/etnoclima/)
 
 [Parte I](publications/white-paper/volume-i/v0.5.2/parte-i.md) · [Parte II](publications/white-paper/volume-i/v0.5.2/parte-ii.md) · [33 referências](publications/white-paper/volume-i/v0.5.2/referencias.md) · [Transcrição integral](publications/white-paper/volume-i/v0.5.2/white-paper-v0.5.2.txt)
 
