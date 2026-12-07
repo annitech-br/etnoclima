@@ -17,7 +17,7 @@
 
 **[Ler Parte I](parte-i.md) · [Ler Parte II](parte-ii.md) · [Referências bibliográficas](referencias.md)**
 
-[Transcrição original das 28 páginas](white-paper-v0.5.2.txt)
+**[PDF original da edição 0.5.2](ETNOCLIMA_White_Paper_Vol_I_v0.5.2.pdf)** · [Transcrição original das 28 páginas](white-paper-v0.5.2.txt)
 
 ---
 
